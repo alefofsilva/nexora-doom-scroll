@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#040e0b">
+<meta name="description" content="De Víctor von Doom al soberano de Latveria. Un recorrido interactivo de Nexora inspirado en Avengers: Doomsday.">
+<title>Doctor Doom — Nexora</title>
+<link rel="preload" href="bodoni.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" as="image" href="frontal.webp">
+<link rel="stylesheet" href="style.css">
+<script defer src="scroll.js"></script>
+</head>
+<body>
+<header>
+  <a class="brand" href="#doom" aria-label="Nexora, inicio">NEXORA<span>.</span></a>
+  <nav aria-label="Capítulos">
+    <a href="#mascara">Máscara</a><a href="#cine">Cine</a><a href="#latveria">Latveria</a><a href="#armadura">Armadura</a><a href="#archivo">Archivo</a>
+  </nav>
+  <button id="audio" aria-label="Activar sonido" aria-pressed="false"><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="audio-label">Sonido</span></button>
+  <div id="track"></div>
+</header>
+<main>
+  <section class="hero" id="doom" aria-label="La máscara de Doctor Doom">
+    <div class="stage">
+      <div class="storm"></div>
+      <div class="portrait">
+        <img src="victor-real.webp" alt="Víctor von Doom con capucha verde y la mirada al frente" fetchpriority="high">
+        <div class="retract" aria-hidden="true"></div><div class="shade"></div>
+        <div class="steel" aria-hidden="true">
+          <div class="gaze"></div><div class="plate"></div><div class="plate"></div><div class="plate"></div><div class="plate"></div>
+          <div class="plate"></div><div class="plate"></div><div class="plate"></div>
+          <div class="seal"></div>
+        </div>
+      </div>
+      <div class="title">
+        <h1><span>Doctor</span><strong>Doom</strong></h1>
+        <p>Avengers <b>·</b> Doomsday</p>
+      </div>
+      <canvas aria-hidden="true"></canvas>
+      <a class="hint" href="#mascara"><span class="mouse"></span>Deslizá para armar la máscara</a>
+      <div class="assembly"><span>La máscara</span><div class="slots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+    </div>
+    <div id="mascara"></div>
+  </section>
+  <section id="cine" class="cinema" aria-label="Secuencia de Doomsday controlada por desplazamiento">
+    <div class="stage">
+      <div class="screen">
+        <canvas id="film" width="636" height="404" aria-label="Desde el impacto en el campo de batalla hasta el trono de Doom"></canvas>
+      </div>
+      <div class="film-name"><p class="tag">Avengers</p><h2>Doomsday</h2></div>
+      <div class="film-line" aria-hidden="true"><div></div></div>
+    </div>
+  </section>
+  <section class="city" id="latveria" aria-labelledby="kingdom">
+    <div class="stage">
+      <img class="land" src="city.jpg" alt="Fortaleza de Latveria sobre las montañas">
+      <div class="ruler"><img src="soberano.webp" alt="Doom camina entre la niebla con la capa extendida"></div>
+      <div class="kingdom-title"><p class="tag">El reino de Doom</p><h2 id="kingdom">Latveria</h2></div>
+    </div>
+  </section>
+  <section id="armadura" class="gallery" aria-label="Galería de la armadura">
+    <div class="stage">
+      <div class="slides">
+        <img src="frontal.webp" alt="Detalle de la máscara de acero bajo la capucha">
+        <img src="soberano.webp" alt="Broches, cadena y coraza de la armadura de Doom">
+        <img src="legion.webp" alt="Doom de espaldas, con la capa desplegada ante cinco robots al atardecer">
+      </div>
+      <div class="details">
+        <p class="tag">La armadura</p>
+        <div class="caption">
+          <h2>Acero</h2>
+          <p class="description">Bajo la capucha, el metal oculta las cicatrices de Víctor.</p>
+        </div>
+        <div class="choices" role="group" aria-label="Ver detalles de la armadura">
+          <button aria-pressed="true">Máscara</button><button aria-pressed="false">Coraza</button><button aria-pressed="false">Capa</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="archivo" class="archive" aria-labelledby="file-title">
+    <div><p class="tag">Archivo de Latveria</p><h2 id="file-title">Víctor <br>von Doom</h2>
+      <dl><div><dt>Identidad</dt><dd>Doctor Doom</dd></div><div><dt>Dominio</dt><dd>Latveria</dd></div>
+      <div><dt>Disciplinas</dt><dd>Ciencia y hechicería</dd></div><div><dt>Interpretado por</dt><dd>Robert Downey Jr.</dd></div></dl>
+    </div>
+    <figure><div class="print"><img src="iris.webp" alt="El ojo verde de Víctor a través de la máscara de acero"></div><figcaption>Avengers: Doomsday</figcaption></figure>
+  </section>
+</main>
+<footer><span>Nexora · Proyecto de fans independiente</span><a href="#doom">Volver al inicio</a></footer>
+</body>
+</html>
